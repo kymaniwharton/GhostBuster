@@ -1,0 +1,23 @@
+# ╔═══════════════════════════════════════════════════════╗
+# ║              G H O S T B U S T E R                   ║
+# ║        The world's first reliable totem fix           ║
+# ╚═══════════════════════════════════════════════════════╝
+
+# Players with ping BELOW this value (in milliseconds) will NEVER ghost.
+# Their death packets arrive fast enough that no hold is needed.
+# Default: 50ms  (recommended: leave this alone)
+low-ping-threshold-ms: 50
+
+# For players ABOVE the threshold, the fatal-damage event is held for:
+#   delay_ticks = ceil(ping / ping-divisor), capped at max-delay-ticks
+#
+# A divisor of 20 means:
+#   100ms ping → 5 ticks of hold
+#   200ms ping → 10 ticks of hold (capped)
+#   400ms ping → 10 ticks of hold (capped)
+ping-divisor: 20.0
+
+# Hard cap on how many ticks a death can be held.
+# 10 ticks = 500ms. Beyond this the player likely has no totem or a broken connection.
+# Raising this too high will make dying feel sluggish for very high-ping players.
+max-delay-ticks: 10

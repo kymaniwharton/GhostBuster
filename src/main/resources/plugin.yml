@@ -1,0 +1,8 @@
+name: Ghostbuster
+version: 1.0.0
+main: dev.ghostbuster.Ghostbuster
+api-version: "1.21"
+author: YourName
+description: "The world's first reliable solution for totem ghosting. Low-ping players never ghost. High-ping players experience massively reduced ghosting."
+
+folia-supported: false
